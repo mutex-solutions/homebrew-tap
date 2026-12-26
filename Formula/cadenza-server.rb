@@ -8,27 +8,28 @@
 class CadenzaServer < Formula
   desc "Self-hosted server for Cadenza: artifacts, questions and notifications"
   homepage "https://github.com/mutex-solutions/cadenza"
-  version "0.3.7"
+  version "0.3.8"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.7/cadenza-server_darwin_universal.tar.gz"
-    sha256 "9d848bfbe0939ffca68eb1c8ecddf081a614f29949da6a04c758c239ca867181"
+    url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.8/cadenza-server_darwin_universal.tar.gz"
+    sha256 "0e1d12435920ce7f583e405ff202212e5cf3a4bc688d864314346346fc9bf7b2"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.7/cadenza-server_linux_arm64.tar.gz"
-      sha256 "d6bd86d6749d6cb784a692d3edbe9059ac2eb5cc56eac357dd918a1983411b79"
+      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.8/cadenza-server_linux_arm64.tar.gz"
+      sha256 "6c68fc47b095e710dc54b3ac846ffc3c3a259bb954308ad093b51fc5042c9c67"
     end
     on_intel do
-      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.7/cadenza-server_linux_amd64.tar.gz"
-      sha256 "911b722af98450b5278bb4e9a8c16482e9b361e89aeae8f29e6e64d423b7fab2"
+      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.8/cadenza-server_linux_amd64.tar.gz"
+      sha256 "368aa7f2ed301025a9e3b21348f15d4a914b72de7e256e71eca7cb7113d4dd8f"
     end
   end
 
   def install
     bin.install "cadenza-server"
+    prefix.install Dir["THIRD_PARTY_LICENSES"]
   end
 
   def post_install
@@ -70,6 +71,9 @@ class CadenzaServer < Formula
       Start:    brew services start cadenza-server
       Address:  the server picks a free port on first start; see
                 #{var}/log/cadenza-server.log or #{var}/cadenza-server/server.json
+      Updates:  after its first whole day of running the server asks the project once a day for the newest version,
+                which counts installations. Admin → Server or CADENZA_UPDATE_CHECK=off in the settings turns it off:
+                https://github.com/mutex-solutions/cadenza/blob/main/docs/update-check.md
     EOS
   end
 
