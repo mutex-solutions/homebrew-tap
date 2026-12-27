@@ -7,22 +7,22 @@
 class Cadenza < Formula
   desc "Let coding agents show their work and ask you questions"
   homepage "https://github.com/mutex-solutions/cadenza"
-  version "0.3.12"
+  version "0.3.13"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.12/cadenza_darwin_universal.tar.gz"
-    sha256 "32971cbd730b0451fec96a990276f8161a22cc667ae22a340c8a3c358250d4dd"
+    url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.13/cadenza_darwin_universal.tar.gz"
+    sha256 "2008cd7b2cb782e97e922acf3008062630fa2f8c4da0b86c7d01489867dff418"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.12/cadenza_linux_arm64.tar.gz"
-      sha256 "ba29ff1e60a44dca73fb48a9f1e55c33235235765350122e2ac6feb5ec7bdff4"
+      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.13/cadenza_linux_arm64.tar.gz"
+      sha256 "0a331f0051dcf3b94ae9a2f8da02eaeb9803f2b1faceaff7cee0df5b8bd3c91e"
     end
     on_intel do
-      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.12/cadenza_linux_amd64.tar.gz"
-      sha256 "b8d9c81d45e8b4eb4d1cd2115b3eb32a5dfb0de7011dbef7a6a30bd6ae688e18"
+      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.3.13/cadenza_linux_amd64.tar.gz"
+      sha256 "ae192379b88a63c16d6057590ccd36d89fb62d92de74a24f85de4bf8bf832212"
     end
   end
 
