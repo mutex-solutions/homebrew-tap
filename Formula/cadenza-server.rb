@@ -8,22 +8,22 @@
 class CadenzaServer < Formula
   desc "Self-hosted server for Cadenza: artifacts, questions and notifications"
   homepage "https://github.com/mutex-solutions/cadenza"
-  version "0.4.2"
+  version "0.4.3"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/mutex-solutions/cadenza/releases/download/v0.4.2/cadenza-server_darwin_universal.tar.gz"
-    sha256 "ea26c52009d2429e698a26a4de5b6954e9c16a36e40770cfae5e2527e2e633cd"
+    url "https://github.com/mutex-solutions/cadenza/releases/download/v0.4.3/cadenza-server_darwin_universal.tar.gz"
+    sha256 "74dd0283991753ae8b492d82a6798ce81d895639ec70784f6011b02ccefba7c7"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.4.2/cadenza-server_linux_arm64.tar.gz"
-      sha256 "30a0d6ac064eed78622662a0d1b802b198875edbffea29cce184b45117b4c872"
+      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.4.3/cadenza-server_linux_arm64.tar.gz"
+      sha256 "57299e3340c714a92a9e983a8f25ec62bc57bc29f405008c9d4b140762054ab3"
     end
     on_intel do
-      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.4.2/cadenza-server_linux_amd64.tar.gz"
-      sha256 "594584b1aad2e8df91b6246937ddd2f5d63c31638315ea4b508c04636d5ff981"
+      url "https://github.com/mutex-solutions/cadenza/releases/download/v0.4.3/cadenza-server_linux_amd64.tar.gz"
+      sha256 "ee709bf5900892c862ae7832aaf57cc2bb329f1f9008981caf7f2719f8c8bacc"
     end
   end
 
